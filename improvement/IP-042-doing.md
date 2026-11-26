@@ -4,10 +4,12 @@ tags: [service, source-code-rescue, web3, vibe-coding, broker, marketing, goodfi
 status: todo
 priority: high
 created-date: 2026-10-07
-updated-date: 2026-10-07
+updated-date: 2026-11-26
 author: neo
 owner: Anderson (CEO)
 ---
+
+> **Gộp (2026-11-26):** Ra mắt cùng dịch vụ audit smart contract (họp 21/11) và IP-007 (AI-Powered Source Code Audit, đang pending) thành **một** lần ra mắt. Xếp lịch: tháng 1/2027.
 
 #### Cải tiến 42 (IP-042): Đưa Source Code Rescue ra thị trường — Web3 vibe-code founders
 
@@ -52,7 +54,7 @@ owner: Anderson (CEO)
   * **IP liên quan:** [IP-020](./IP-020-doing.md) (Broker Sales Kit), [IP-022](./IP-022-doing.md) (Broker Directory), [IP-007](./pending/IP-007-doing.md) (AI-Powered Source Code Audit — pending)
   * **Tài liệu dịch vụ:** [source-code-rescue.md](../../marketing/services/source-code-rescue/source-code-rescue.md), [source-code-rescue-message.md](../../marketing/services/source-code-rescue/source-code-rescue-message.md), [competitor-analytics.md](../../marketing/services/source-code-rescue/competitor-analytics.md)
   * **Nguồn tư liệu cho case study:**
-    * America Fun: [america-fun.md](../../clients/strategic/america-fun.md), [IP-018](./archived/IP-018-archived.md) (Pilot Solodev)
+    * America Fun: [Vesper.md](../../clients/Vesper.md), [IP-018](./archived/IP-018-archived.md) (Pilot Solodev)
     * Bullion (khách hàng: công ty Arco): `proposal/bidding/arco-v3/audit-report/` (4 báo cáo BullionFX: Admin, Backend, Mobile, Subgraph)
     * Blockwrap: `proposal/bidding/helix-blockwrap/` (gồm `before-code-base/` và báo cáo UI/UX frontend verification)
 

@@ -1,11 +1,13 @@
 ---
 type: improvement-plan
 tags: [cyberk-way, agentic, ai, agent-engineering, gitbook, thought-leadership]
-status: doing
+status: canceled
 priority: high
 created: 2026-03-18
 deadline: 2026-03-22
 ---
+
+> **Hủy (2026-11-26, Anderson duyệt khi dọn IP):** Trễ hạn 22/03/2026 hơn 8 tháng. Đề xuất chuyển ý tưởng thành video trong kế hoạch self-media (S-005).
 
 # IP-028: Viết Bài Cách Cyberk Xây dựng Hệ thống Agentic
 

@@ -6,6 +6,8 @@ priority: high
 created: 2026-08-06
 ---
 
+> **Ghi chú (2026-11-26):** Quyết định cùng Employee Plan COO cho Brian và các điểm treo trong `employee/workflow/profit-sharing-rules.md`. Xếp lịch: Q1/2027.
+
 #### Cải tiến 35 (IP-035): Xây dựng Hệ thống Equity & Chính sách Cổ phần Nhân viên Cyberk
 
 * **Mục tiêu:** Xây dựng một bộ thỏa thuận equity (cổ phần) toàn diện, được kiểm duyệt bởi luật sư, ký kết đầy đủ bởi hội đồng công ty, và tổ chức đợt phân phát equity đầu tiên cho toàn thể nhân viên Cyberk — coi equity như một dạng **tài nguyên chiến lược** có thể phân phối và quản trị minh bạch.

@@ -1,10 +1,12 @@
 ---
 type: improvement-plan
 tags: [cyberk-way, operations, data, ai-native, service]
-status: todo
+status: canceled
 priority: high
 created: 2026-04-08
 ---
+
+> **Hủy (2026-11-26, Anderson duyệt khi dọn IP):** KR tính đến 07/2026 nhưng không có cập nhật từ 04/2026.
 
 #### Cải tiến 32 (IP-032): Xây dựng Team Data & Data Pipeline Service
 

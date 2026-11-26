@@ -3,6 +3,8 @@ type: ip
 tags: [quality, automation, native-ai]
 ---
 
+> **Ghi chú (2026-11-26):** Sẽ ra mắt cùng IP-042 (Source Code Rescue) vào tháng 1/2027.
+
 # Cải tiến 7 (IP-007): AI-Powered Source Code & Architecture Audit
 
 * **Mục tiêu:** Xây dựng một workflow tự động, sử dụng AI để kiểm tra và xác thực chất lượng mã nguồn và cấu trúc kiến trúc của dự án.

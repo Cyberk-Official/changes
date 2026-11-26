@@ -6,6 +6,8 @@ priority: high
 created: 2026-03-15
 ---
 
+> **Hoàn thành (2026-11-26, Anderson duyệt khi dọn IP):** File đã ghi status done; chuyển vào archived.
+
 # IP-024: Viết Bài Triết lý Thiết kế Software của Cyberk
 
 ## 1. Mục tiêu

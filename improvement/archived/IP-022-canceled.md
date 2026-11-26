@@ -1,7 +1,10 @@
 ---
 type: ip
 tags: [broker, organization]
+status: canceled
 ---
+
+> **Hủy (2026-11-26, Anderson duyệt khi dọn IP):** Gộp vào IP-036 (Customer Database). Hồ sơ broker (Jon, Justin) đã nằm trong `clients/`.
 
 # IP-022: Broker Directory — Quản lý Danh sách & Chiến lược Broker
 

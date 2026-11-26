@@ -7,6 +7,8 @@ created: 2026-08-17
 owner: Anderson (CEO)
 ---
 
+> **Gộp (2026-11-26):** Gộp việc viết Quy định bảo mật Media (`policy/media/media-security-policy.html`) + Cam kết bảo mật Media vào IP này. Đề xuất giao Anna, tháng 1/2027.
+
 #### Cải tiến 39 (IP-039): Ra Quyết định bằng Văn bản — Written Decision-Making & Policy System
 
 * **Mục tiêu:** Xây dựng hệ thống ra quyết định bằng văn bản chuyên nghiệp tại Cyberk. Mọi quyết định quan trọng, chính sách nội bộ (Policy) đều được ban hành chính thức qua Email, lưu trữ có hệ thống, và nhắc nhở qua Telegram. Biến Cyberk từ "nói miệng, chat Telegram" sang "ra văn bản, có truy vết".

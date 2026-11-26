@@ -1,76 +1,55 @@
 ---
 type: kanban
 tags: [cyberk-way]
+updated-date: 2026-11-26
 ---
 
 # Kanban Board - Improvement Plans
 
 Theo dõi tiến độ thực hiện các Kế hoạch Cải tiến (Improvement Plans - IP).
 
-> Cập nhật: 20/03/2026. Ưu tiên theo strategy: Agentic (nóng) > Operations > Marketing/Service > Broker (dài hạn) > AI Native (dài hạn).
+> Cập nhật: 26/11/2026 — dọn theo 3 nhóm Làm ngay / Xếp sau / Bỏ (Anderson duyệt). Bản trước: `archived/kanban-board-backup-2026-11-26.md`.
+> ⚠️ **S-004 (Agentic AI) hiện không còn IP nào đang chạy** (IP-026 done, IP-027 canceled, IP-028 canceled) — cần quyết định ở Retrospective cuối năm (28/11): bỏ chiến lược hay tạo IP mới.
 
-## ⚙️ Operations — Quy trình vận hành
+## 🔥 Làm ngay
 
+- [ ] **[IP-040](./IP-040-doing.md)**: Chuẩn hóa bàn giao Sale → Dự án (Pre-Kick-off Handover) `doing` — xong trước khi kick-off Mileon (dự kiến 12/2026). AI soạn checklist + template, Anderson duyệt · *S-006*
+- [ ] **[IP-041](./IP-041-doing.md)**: Điều khoản quyền sử dụng hình ảnh VJ trong hợp đồng lao động `doing` — giao **Anna** (team đang quay video hằng tuần) · *S-005*
 
-- [ ] **[IP-031](./IP-031-doing.md)**: Tái thiết lại các cuộc họp công ty & 1-Day Sprint `todo`
-- [ ] **[IP-032](./IP-032-doing.md)**: Xây dựng Team Data & Data Pipeline Service `todo`
+## ⏸️ Xếp sau
 
-- [ ] **[IP-037](./IP-037-doing.md)**: Quản lý Cyberk theo Dự án — Project-Based Governance `doing` `priority: high` `deadline: W33-W36`
-
-## 🔥 Ưu tiên cao — Agentic (thị trường đang nóng, cần nhanh)
-
-- [ ] **[IP-026](./IP-026-doing.md)**: Mở rộng Website — Capabilities Pages & How We Build `doing` `deadline: 31/03`
-- [ ] **[IP-027](./IP-027-doing.md)**: Triển khai Năng lực AI Agentic — seminar + bài viết + branding `doing` `deadline: 14/04`
-- [ ] **[IP-028](./IP-028-doing.md)**: Viết Bài Agentic Engineering (CTO) `doing` `deadline: 22/03`
-
-## 🚧 Đang chạy — Marketing & Service
-
-- [ ] **[IP-023](./IP-023-doing.md)**: Tái Cấu Trúc Dịch vụ — Product Design, Product Build, Tech Labs `doing`
-- [ ] **[IP-024](./IP-024-doing.md)**: Viết Bài Triết lý Thiết kế Software `todo`
-- [ ] **[IP-038](./IP-038-doing.md)**: Member Content Adoption — Chiến tranh Nhân dân trong Sản xuất Nội dung `todo` `priority: high`
-- [ ] **[IP-042](./IP-042-doing.md)**: Đưa Source Code Rescue ra thị trường — Web3 vibe-code founders `todo` `priority: high` `deadline: 31/10 (Sale-kit + website)`
-
-
-
-## 🟡 Ưu tiên trung bình — Broker (quan trọng, dài hạn vài năm)
-
-- [ ] **[IP-014](./IP-014-doing.md)**: Broker Kit — MOU & Chính sách Hợp tác
-- [ ] **[IP-020](./IP-020-doing.md)**: Broker Sales Kit — Bộ công cụ bán hàng
-- [ ] **[IP-022](./IP-022-doing.md)**: Broker Directory — Quản lý Danh sách Broker
-
-## 🔵 Ưu tiên thấp — AI Native / Solodev (quan trọng, chạy dài hạn)
-
-
-- [ ] **[IP-013](./IP-013-doing.md)**: Đóng gói Phương pháp Phát triển Phần mềm
-- [ ] **[IP-018](./IP-018-doing.md)**: Pilot Solodev — America Fun `doing`
-
-## 🏛️ Company Building — Governance & HR
-
-- [ ] **[IP-035](./IP-035-doing.md)**: Xây dựng Hệ thống Equity & Chính sách Cổ phần Nhân viên `todo` `priority: high`
-- [ ] **[IP-036](./IP-036-doing.md)**: Customer Intelligence Database — Tài sản Dữ liệu Khách hàng `todo` `priority: high`
-- [ ] **[IP-039](./IP-039-doing.md)**: Ra Quyết định bằng Văn bản — Written Decision-Making & Policy System `todo` `priority: high`
-- [ ] **[IP-041](./IP-041-doing.md)**: Bổ sung Điều khoản Quyền Sử dụng Hình ảnh VJ vào Hợp đồng Lao động `todo`
-
-## 📥 Backlog
-
-- [ ] **[IP-025](./IP-025-doing.md)**: Smart Contract Claim USDT/USDC — Thanh toán Freelancer
+| IP | Nội dung | Xếp đến | Người | Strategy |
+|---|---|---|---|---|
+| [IP-014](./IP-014-doing.md) | Broker Kit — MOU & Chính sách hoa hồng | Trước khi onboard broker mới | Anderson | S-002 |
+| [IP-042](./IP-042-doing.md) | Source Code Rescue (+ audit smart contract + IP-007) — một lần ra mắt | 01/2027 | Anderson | S-002 |
+| [IP-035](./IP-035-doing.md) | Hệ thống Equity — quyết cùng kế hoạch COO Brian & chia lợi nhuận | Q1/2027 | Anderson | S-006 |
+| [IP-036](./IP-036-doing.md) | Customer Intelligence Database (đã gộp IP-022; `clients/` là v1) | Q1/2027 | — | S-006 |
+| [IP-037](./IP-037-doing.md) | Quản trị theo dự án — tiếp nối bằng việc chuyển PO handbook sang Google Sheet | Theo việc PO handbook | Brian | S-001 |
+| [IP-038](./IP-038-doing.md) | Member Content Adoption — chờ IP-035 | Sau IP-035 | Anna / Media | S-005 |
+| [IP-039](./IP-039-doing.md) | Ra quyết định bằng văn bản (gộp Quy định bảo mật Media) | 01/2027 | Anna | S-006 |
 
 ## ⏸️ Pending (Tạm dừng)
 
 - [ ] **[IP-002](./pending/IP-002-doing.md)**: Bổ sung tài liệu BRD cho các Key Features
 - [ ] **[IP-004](./pending/IP-004-doing.md)**: Nâng cao chất lượng Unit Test
 - [ ] **[IP-006](./pending/IP-006-doing.md)**: Xây dựng nhật ký dự án
-- [ ] **[IP-007](./pending/IP-007-doing.md)**: AI-Powered Source Code Audit
+- [ ] **[IP-007](./pending/IP-007-doing.md)**: AI-Powered Source Code Audit — ra mắt cùng IP-042 (01/2027)
 - [ ] **[IP-008](./pending/IP-008-doing.md)**: Automated Business Document Audit
 - [ ] **[IP-009](./pending/IP-009-doing.md)**: Automated Technical Compliance Audit
 - [ ] **[IP-010](./pending/IP-010-doing.md)**: Clarification Question Framework cho PRD
 
-## 📦 Archived (Hoàn thành)
+## 📦 Archived
 
-- [x] **[IP-034](./archived/IP-034-done.md)**: Xây dựng Bộ phận Sản xuất Nội dung New-Media — Completed 2026-08-14
-- [x] **[IP-033](./archived/IP-033-done.md)**: Chuẩn hoá Phương thức Vận hành Công ty cho các Dự án — Completed 2026-08-17
-- [x] **[IP-029](./archived/IP-029-done.md)**: Chuẩn hóa Quy trình Kick-off Dự án Mới — Completed 2026-08-17
-- [x] **[IP-011](./archived/IP-011-done.md)**: Triển khai mô hình Solo-Dev — Completed 2026-08-17
+### Hoàn thành (done)
+- [x] **[IP-031](./archived/IP-031-done.md)**: Tái thiết lại các cuộc họp công ty & 1-Day Sprint — đã thành nếp (26/11/2026)
+- [x] **[IP-024](./archived/IP-024-done.md)**: Viết Bài Triết lý Thiết kế Software (26/11/2026)
+- [x] **[IP-020](./archived/IP-020-done.md)**: Broker Sales Kit — Bộ công cụ bán hàng (26/11/2026)
+- [x] **[IP-034](./archived/IP-034-done.md)**: Xây dựng Bộ phận Sản xuất Nội dung New-Media — 2026-08-14
+- [x] **[IP-033](./archived/IP-033-done.md)**: Chuẩn hoá Phương thức Vận hành Công ty cho các Dự án — 2026-08-17
+- [x] **[IP-029](./archived/IP-029-done.md)**: Chuẩn hóa Quy trình Kick-off Dự án Mới — 2026-08-17
+- [x] **[IP-011](./archived/IP-011-done.md)**: Triển khai mô hình Solo-Dev — 2026-08-17
+- [x] **[IP-030](./archived/IP-030-done.md)**: Đóng gói Cyberk flow (AI Native Software Development)
+- [x] **[IP-026](./archived/IP-026-done.md)**: Mở rộng Website — Capabilities Pages & How We Build
 - [x] **[IP-016](./archived/IP-016-done.md)**: Content Engine & Analytics Reporting
 - [x] **[IP-001](./archived/IP-001-doing.md)**: Chuẩn hóa tài liệu PRD
 - [x] **[IP-005](./archived/IP-005-doing.md)**: Đào tạo AI-Driven Development
@@ -80,4 +59,13 @@ Theo dõi tiến độ thực hiện các Kế hoạch Cải tiến (Improvement
 - [x] **[IP-012](./archived/IP-012-done.md)**: Tái cấu trúc Tổ chức theo Solo-Dev
 - [x] **[IP-019](./archived/IP-019-done.md)**: Nâng cấp Hệ thống Quản lý Tài chính
 - [x] **[IP-021](./archived/IP-021-done.md)**: Agreement Kit — Bộ văn bản Pháp lý
-- [x] **[IP-030](./archived/IP-030-done.md)**: Đóng gói Cyberk flow (AI Native Software Development)
+
+### Hủy / lưu trữ (canceled)
+- [-] **[IP-028](./archived/IP-028-canceled.md)**: Viết Bài Agentic Engineering (CTO) — trễ 8 tháng, đề xuất chuyển thành video (26/11/2026)
+- [-] **[IP-032](./archived/IP-032-canceled.md)**: Team Data & Data Pipeline Service — không tiến triển từ 04/2026 (26/11/2026)
+- [-] **[IP-025](./archived/IP-025-canceled.md)**: Smart Contract Claim USDT/USDC (26/11/2026)
+- [-] **[IP-022](./archived/IP-022-canceled.md)**: Broker Directory — gộp vào IP-036 (26/11/2026)
+- [-] **[IP-027](./archived/IP-027-canceled.md)**: Triển khai Năng lực AI Agentic
+- [-] **[IP-013](./archived/IP-013-canceled.md)**: Đóng gói Phương pháp Phát triển Phần mềm
+- [-] **[IP-018](./archived/IP-018-archived.md)**: Pilot Solodev — America Fun
+- [-] **[IP-023](./archived/IP-023-archived.md)**: Tái Cấu Trúc Dịch vụ — Product Design, Product Build, Tech Labs

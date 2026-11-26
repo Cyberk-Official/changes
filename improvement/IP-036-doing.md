@@ -6,6 +6,8 @@ priority: high
 created: 2026-08-06
 ---
 
+> **Gộp (2026-11-26):** IP-022 Broker Directory đã gộp vào IP-036. `clients/` (26 hồ sơ phẳng, dọn 23/11) là phiên bản đầu tiên của database này. Xếp lịch: Q1/2027.
+
 #### Cải tiến 36 (IP-036): Xây dựng Customer Intelligence Database — Tài sản Dữ liệu Khách hàng Cyberk
 
 * **Mục tiêu:** Xây dựng hệ thống database khách hàng toàn diện bao gồm: hồ sơ khách hàng tiềm năng, lịch sử bidding, lịch sử tiếp cận và tương tác — biến dữ liệu khách hàng thành **tài sản có giá trị định lượng được của công ty**.

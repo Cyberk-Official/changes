@@ -7,6 +7,8 @@ created: 2026-08-11
 owner: Anna (announce), Brian (review)
 ---
 
+> **Gộp (2026-11-26):** Kế hoạch W33–36 chưa chạy. Phần tiếp nối là việc chuyển PO handbook sang Google Sheet (`handbook/Claude outputs/po-handbook-google-sheet-plan.md`), đề xuất giao Brian.
+
 #### Cải tiến 37 (IP-037): Quản lý Cyberk theo Dự án — Project-Based Governance
 
 * **Mục tiêu:** Chuyển đổi mô hình quản trị Cyberk từ theo phòng ban sang **theo dự án** — mỗi dự án là một đơn vị đo lường hiệu suất độc lập. Tăng năng lực quản trị, tạo khả năng đo lường và truy vết hiệu suất của toàn công ty theo từng project.

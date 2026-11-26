@@ -2,9 +2,12 @@
 type: ip
 tags: [broker, marketing]
 created-date: 2026-03-19
-updated-date: 2026-10-07
+updated-date: 2026-11-26
 author: anderson
+status: done
 ---
+
+> **Hoàn thành (2026-11-26, Anderson duyệt khi dọn IP):** KR1–4 đã có: sale kit 00–05 (23/11), CEX playbook (25/11), bảng giá. KR5 (broker dùng kit trong 3 pitch) tự diễn ra khi làm việc với broker.
 
 # IP-020: Broker Sales Kit — Bộ công cụ bán hàng
 

@@ -1,7 +1,10 @@
 ---
 type: improvement
 tags: [cyberk-way, operations]
+status: done
 ---
+
+> **Hoàn thành (2026-11-26, Anderson duyệt khi dọn IP):** Đã thành nếp: BOM hằng tuần, New Media hằng tuần, COO Sync, báo cáo hằng ngày, mô hình 30 ngày merge production mỗi ngày.
 
 #### Cải tiến 31 (IP-031): Tái thiết lại các cuộc họp công ty và chuyển đổi sang 1-Day Sprint
 

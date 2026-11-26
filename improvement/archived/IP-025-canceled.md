@@ -1,10 +1,12 @@
 ---
 type: improvement-plan
 tags: [engineering, smart-contract, payment, freelancer, ethereum]
-status: todo
+status: canceled
 priority: high
 created: 2026-03-15
 ---
+
+> **Hủy (2026-11-26, Anderson duyệt khi dọn IP):** Không có tiến triển từ 04/2026, không phục vụ chiến lược nào.
 
 # IP-025: Smart Contract Claim USDT/USDC — Thanh toán Freelancer & Thưởng
 
