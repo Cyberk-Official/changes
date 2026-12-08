@@ -1,7 +1,13 @@
 ---
 type: ip
 tags: [quality]
+status: canceled
+created-date: 2026-04-08
+updated-date: 2026-12-08
+author: neo
 ---
+
+> **Hủy — Đã hấp thụ bởi Asimov (2026-12-08, Anderson duyệt):** Chuẩn Unit Test & TDD đã được hấp thụ vào `asimov-build` (vòng RED → GREEN → REFACTOR và verify gates). Phần Developer tự chạy manual test theo `Testcase` được tách riêng thành [IP-043](../IP-043-doing.md).
 
 # Cải tiến 4 (IP-004): Nâng cao chất lượng và độ bao phủ của Unit Test
 
@@ -20,5 +26,21 @@ tags: [quality]
     2. **Tích hợp CI/CD:** Cấu hình pipeline để chạy kiểm tra coverage và thực thi quy tắc trên mỗi Pull Request.
     3. **Xử lý Legacy Code:** Phân tích code base, xác định các module ưu tiên và đưa vào backlog để cải thiện dần.
     4. **Đào tạo:** Tổ chức workshop về các kỹ thuật viết unit test hiệu quả (ví dụ: mocking, dependency injection) để team có thể đạt được coverage một cách ý nghĩa, không chỉ là chạy theo con số.
-* **Status:** `Chưa bắt đầu`
-* **Thực tế (Ghi chú/Dấu vết):** *(sẽ cập nhật liên kết tới tài liệu tiêu chuẩn, cấu hình CI/CD)*
+* **Status:** `Đã huỷ`
+* **Ngày đóng:** `2026-12-08`
+* **Thực tế (Ghi chú/Dấu vết):**
+    * 2026-12-08: Đóng IP do chuẩn TDD / Unit Test đã nằm trực tiếp trong cổng kiểm soát của `asimov-build`; phần manual test theo `Testcase` cho developer chuyển sang [IP-043](../IP-043-doing.md).
+
+---
+
+## 📚 Lessons Learned
+
+**Trường hợp:** Huỷ *(Đã hấp thụ bởi giải pháp tốt hơn)*
+**Ngày đóng:** 2026-12-08
+
+### ❌ Lý do huỷ
+- Kế hoạch cũ (mở workshop, ép con số 90% coverage thủ công) chưa chạy và không còn khớp với cách làm hiện tại.
+- Phần TDD (`RED → GREEN → REFACTOR`) và verify gates đã nằm trong `asimov-build`.
+
+### 📝 Ghi chú
+- Không cần IP thay thế cho Unit Test. Phần dev tự chạy manual test theo tab `Testcase` tách riêng sang [IP-043](../IP-043-doing.md).

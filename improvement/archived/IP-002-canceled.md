@@ -1,7 +1,13 @@
 ---
 type: ip
 tags: [documentation]
+status: canceled
+created-date: 2026-04-08
+updated-date: 2026-12-08
+author: neo
 ---
+
+> **Hủy — Đã hấp thụ bởi Asimov (2026-12-08, Anderson duyệt):** Toàn bộ bài toán viết và quản lý BRD chuẩn hóa đã được hấp thụ trực tiếp vào quy trình `asimov-brd` và cấu trúc `docs/brd/` trong hệ sinh thái Asimov.
 
 # Cải tiến 2 (IP-002): Bổ sung tài liệu BRD cho các Key Features
 
@@ -15,5 +21,22 @@ tags: [documentation]
     1.  Tổ chức một buổi họp với các PM/lead để thống nhất định nghĩa và cách xác định `key features`.
     2.  Yêu cầu các PM/lead lập danh sách `key features` cho dự án của họ và trình bày để review chéo.
     3.  Phân công và đặt deadline cho việc viết BRD cho các `key features` còn thiếu.
-*   **Status:** `Chưa bắt đầu`
-*   **Thực tế (Ghi chú/Dấu vết):** *(sẽ cập nhật liên kết tới file/pull request sau khi thực hiện)*
+*   **Status:** `Đã huỷ`
+*   **Ngày đóng:** `2026-12-08`
+*   **Thực tế (Ghi chú/Dấu vết):**
+    *   2026-12-08: Đóng IP do đã được hấp thụ hoàn toàn vào `asimov-brd` (`docs/brd/`) và quy trình PO Feature Request (`handbook/05-product-owner/po-feature-request/`).
+
+---
+
+## 📚 Lessons Learned
+
+**Trường hợp:** Huỷ *(Đã hấp thụ bởi giải pháp tốt hơn)*
+**Ngày đóng:** 2026-12-08
+
+### ❌ Lý do huỷ
+- Kế hoạch cũ dựa trên họp thủ công và viết tay từng file BRD chưa từng chạy từ lúc chuyển sang `pending/`.
+- Việc viết và theo dõi BRD đã chuyển sang `asimov-brd` (`docs/brd/`) cùng quy trình `po-feature-request`.
+
+### 📝 Ghi chú
+- Thay vì ép viết tay bằng mẫu rời, chuyển sang dùng skill `asimov-brd` làm việc cùng AI Agent.
+- Không cần IP thay thế.

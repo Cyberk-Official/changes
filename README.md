@@ -25,9 +25,9 @@ Workspace được tổ chức tinh gọn để tối ưu hóa sự tập trung:
     *   `S-XXX-doing.md`: File Chiến lược định hướng cho 1-3 năm.
     *   `strategies.md`: Index tất cả chiến lược.
 *   **`improvement/`**: Trái tim của sự thay đổi.
-    *   `kanban-board.md`: Bảng theo dõi trạng thái thực thi.
-    *   `IP-XXX-doing.md`: File IP riêng lẻ.
-    *   `archived/`: IP đã hoàn thành/thất bại.
+    *   `IP-XXX-doing.md`: File IP riêng lẻ (trạng thái theo dõi trực tiếp theo thư mục và frontmatter `status`).
+    *   `pending/`: IP tạm dừng.
+    *   `archived/`: IP đã hoàn thành/thất bại/huỷ.
 *   **`plans/`**: Kế hoạch thực thi chi tiết (Plan Files & CSVs).
     *   `IP-XXX/plan.csv`: Danh sách task chi tiết dạng bảng chứa đầy đủ thông tin chuẩn bị publish.
 *   **`skills/`**: Bộ não quy trình (SOPs).

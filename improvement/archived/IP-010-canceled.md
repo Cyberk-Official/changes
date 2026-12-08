@@ -1,7 +1,13 @@
 ---
 type: ip
 tags: [documentation, cyberk-way]
+status: canceled
+created-date: 2026-04-08
+updated-date: 2026-12-08
+author: neo
 ---
+
+> **Hủy — Đã hấp thụ bởi Asimov (2026-12-08, Anderson duyệt):** Quy trình đặt câu hỏi làm rõ yêu cầu trước khi thiết kế kỹ thuật đã được tích hợp trực tiếp vào `asimov-brd` (open questions gửi khách) và `asimov-plan` (discovery & spec).
 
 # Cải tiến 10 (IP-010): Xây dựng bộ câu hỏi làm rõ yêu cầu (Clarification Question Framework) cho PRD
 
@@ -25,5 +31,20 @@ tags: [documentation, cyberk-way]
     4. **Tích hợp AI:**
         * Xây dựng ruleset cho AI dựa trên bộ câu hỏi.
         * Tích hợp vào workflow review tài liệu của AI.
-* **Status:** `Chưa bắt đầu`
-* **Thực tế (Ghi chú/Dấu vết):** *(sẽ cập nhật liên kết tới bộ câu hỏi, template, AI rules)*
+* **Status:** `Đã huỷ`
+* **Ngày đóng:** `2026-12-08`
+* **Thực tế (Ghi chú/Dấu vết):**
+    * 2026-12-08: Đóng IP do đã được hấp thụ trực tiếp vào `asimov-brd` (soạn câu hỏi mở gửi khách) và `asimov-plan` (discovery trước khi lập spec).
+
+---
+
+## 📚 Lessons Learned
+
+**Trường hợp:** Huỷ *(Đã hấp thụ bởi giải pháp tốt hơn)*
+**Ngày đóng:** 2026-12-08
+
+### ❌ Lý do huỷ
+- Thay vì giữ một bộ câu hỏi tĩnh kèm file `.clarification.md` và 2 buổi workshop, phần tìm lỗ hổng yêu cầu và soạn câu hỏi gửi khách đã nằm trong `asimov-brd` và `asimov-plan`.
+
+### 📝 Ghi chú
+- Không cần IP thay thế.

@@ -29,8 +29,7 @@ last-reviewed: 2026-04-08
 - [ ] AI đã hỏi đầy đủ các câu hỏi **phù hợp với trường hợp** (Hoàn thành/Thất bại/Huỷ)
 - [ ] Tất cả tasks trong IP đã được đóng (done/cancelled)
 - [ ] **Lessons Learned** đã được viết vào file IP (section riêng)
-- [ ] File IP được di chuyển về `improvement/archive/`
-- [ ] Kanban board được cập nhật
+- [ ] File IP được di chuyển về `improvement/archived/`
 
 ---
 
@@ -103,10 +102,9 @@ last-reviewed: 2026-04-08
 | File / Folder | Vai trò |
 |---------------|---------|
 | `improvement/IP-[XXX]-doing.md` | File IP cần đóng |
-| `improvement/kanban-board.md` | Cập nhật trạng thái → Done/Cancelled |
 | `tasks/IP-[XXX]/` | Kiểm tra tất cả tasks đã closed |
 | `scheduler.csv` | Đánh dấu tất cả lịch = `done` hoặc `cancelled` |
-| `improvement/archive/` | Nơi lưu IP sau khi đóng |
+| `improvement/archived/` | Nơi lưu IP sau khi đóng |
 | `change-logs/IP-[XXX].md` | Change log + Lessons Learned của IP |
 
 ---
@@ -287,32 +285,18 @@ Trước khi chạy workflow này, đảm bảo:
 
 ---
 
-### Bước 5 — Cập nhật Kanban Board
+### Bước 5 — Archive File IP
 
-1. Mở `improvement/kanban-board.md`
-2. Tìm IP trong cột **Doing**
-3. Xóa khỏi **Doing**, thêm vào:
-   - Cột **Done** (nếu hoàn thành)
-   - Cột **Cancelled** (nếu dừng sớm/thất bại)
-
-   ```markdown
-   - [x] **IP-027**: [Tên IP] — Completed YYYY-MM-DD
-   ```
-
----
-
-### Bước 6 — Archive File IP
-
-1. Tạo folder (nếu chưa có): `improvement/archive/`
+1. Tạo folder (nếu chưa có): `improvement/archived/`
 2. Di chuyển file IP:
    ```bash
-   mv improvement/IP-[XXX]-doing.md improvement/archive/
+   mv improvement/IP-[XXX]-doing.md improvement/archived/
    ```
-3. Đổi tên file (optional): `IP-[XXX]-done.md` để dễ phân biệt
+3. Đổi tên file: `IP-[XXX]-done.md` (hoàn thành) hoặc `IP-[XXX]-canceled.md` (huỷ/thất bại) để dễ phân biệt
 
 ---
 
-### Bước 7 — Tạo Change Log (Optional)
+### Bước 6 — Tạo Change Log (Optional)
 
 > Lessons Learned đã được viết vào file IP ở Bước 2.
 > Bước này tạo change log riêng để dễ theo dõi lịch sử.
@@ -323,7 +307,7 @@ Trước khi chạy workflow này, đảm bảo:
 
 ---
 
-### Bước 8 — Thông báo Đóng IP
+### Bước 7 — Thông báo Đóng IP
 
 1. AI tự format và gửi (có thể hỏi CEO ai cần nhận):
 
@@ -398,10 +382,9 @@ Nếu IP đang chạy nhưng cần đổi hướng hoàn toàn:
 - [ ] Bước 2: Lessons Learned draft + CEO confirm
 - [ ] Bước 3: File IP cập nhật status
 - [ ] Bước 4: Tasks + scheduler đã closed
-- [ ] Bước 5: Kanban board cập nhật
-- [ ] Bước 6: File IP đã archive
-- [ ] Bước 7: Lessons learned lưu (nếu có)
-- [ ] Bước 8: Thông báo gửi team
+- [ ] Bước 5: File IP đã archive
+- [ ] Bước 6: Change log đã lưu (nếu có)
+- [ ] Bước 7: Thông báo gửi team
 ```
 
 ---
@@ -448,8 +431,7 @@ Dạ được anh! Để đóng IP-027, em cần anh confirm:
 Dạ em đã có đủ thông tin! Giờ em sẽ:
 1. Viết Lessons Learned vào file IP (2 phút)
 2. Update status + archive
-3. Update kanban
-4. Gửi thông báo team
+3. Gửi thông báo team
 
 Anh xem qua Lessons Learned em draft rồi confirm giúp em nha!
 ```

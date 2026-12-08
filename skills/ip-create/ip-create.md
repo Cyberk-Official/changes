@@ -21,7 +21,6 @@ description: Tạo mới Improvement Plan (IP) từ ý tưởng — hoạch đ�
 |---------------|---------|
 | `skills/ip-create/ip-template.md` | Template chuẩn — mọi IP phải dùng template này |
 | `improvement/IP-[XXX]-doing.md` | File IP riêng lẻ |
-| `improvement/kanban-board.md` | Bảng Kanban theo dõi trạng thái |
 
 ---
 
@@ -50,15 +49,7 @@ description: Tạo mới Improvement Plan (IP) từ ý tưởng — hoạch đ�
 4. **Không điền** Plans (Kế hoạch hành động), Kế hoạch triển khai, Lịch theo dõi — đó thuộc giai đoạn thực thi.
 5. Lưu file.
 
-### Bước 4 — Cập nhật Kanban Board
-
-1. Mở `improvement/kanban-board.md`.
-2. Thêm dòng vào cột **To Do**:
-   ```markdown
-   - [ ] **IP-027**: [Tên IP]
-   ```
-
-### Bước 5 — Chuẩn bị Nhật ký *(tùy chọn)*
+### Bước 4 — Chuẩn bị Nhật ký *(tùy chọn)*
 
 - Tạo file `improvement/diary/IP-027.md` nếu cần ghi chép quá trình thảo luận.
 

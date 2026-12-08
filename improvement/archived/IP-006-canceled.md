@@ -1,7 +1,13 @@
 ---
 type: ip
 tags: [documentation]
+status: canceled
+created-date: 2026-04-08
+updated-date: 2026-12-08
+author: neo
 ---
+
+> **Hủy — Đã hấp thụ bởi Asimov & PO Daily (2026-12-08, Anderson duyệt):** Nhu cầu truy vết tiến độ phát triển hàng ngày đã được giải quyết bằng `asimov-platform` (daily reports / commit digest) kết hợp Daily Report trên Google Sheet (`po-internal-daily`) và Asimov spec/archive.
 
 # Cải tiến 6 (IP-006): Xây dựng nhật ký dự án (Functional Diary)
 
@@ -25,5 +31,21 @@ tags: [documentation]
     4.  **Thiết lập cơ chế kiểm tra:**
         *   Xây dựng quy trình review định kỳ functional diary.
         *   Thiết lập alert khi phát hiện thiếu diary hoặc cập nhật không đầy đủ.
-*   **Status:** `Đang viết document`
-*   **Thực tế (Ghi chú/Dấu vết):** *(sẽ cập nhật liên kết tới template, rules, và quy trình kiểm tra)*
+*   **Status:** `Đã huỷ`
+*   **Ngày đóng:** `2026-12-08`
+*   **Thực tế (Ghi chú/Dấu vết):**
+    *   2026-12-08: Đóng IP do nhu cầu lưu vết phát triển đã được hấp thụ vào `asimov-platform` (daily reports, commit digest) và quy trình `po-internal-daily`.
+
+---
+
+## 📚 Lessons Learned
+
+**Trường hợp:** Huỷ *(Đã hấp thụ bởi giải pháp tốt hơn)*
+**Ngày đóng:** 2026-12-08
+
+### ❌ Lý do huỷ
+- Bắt từng dev viết tay một file nhật ký riêng cho mỗi FR tốn quá nhiều công ghi chép nên khó duy trì.
+- Phần lưu vết tiến độ đã có trong `asimov-platform` (daily reports, commit digest, meetings), kết hợp Daily Report trên Google Sheet (`po-internal-daily`) và `asimov-archive`.
+
+### 📝 Ghi chú
+- Không cần IP thay thế.

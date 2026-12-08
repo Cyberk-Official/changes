@@ -27,7 +27,7 @@
 
 ```
 0. Hỏi CEO (xác định case) → 1. Gate Check → 2. Viết Lessons Learned →
-3. Update Status → 4. Close Tasks → 5. Update Kanban → 6. Archive → 7. Notify
+3. Update Status → 4. Close Tasks → 5. Archive → 6. Change Log (optional) → 7. Notify
 ```
 
 ---
@@ -66,8 +66,7 @@ flowchart TD
     G --> H[Draft Lessons Learned]
     H --> I[CEO confirm]
     I --> J[Update IP + Archive]
-    J --> K[Update Kanban]
-    K --> L[Notify Team]
+    J --> L[Notify Team]
     L --> M[✅ Closed]
 ```
 
@@ -101,8 +100,8 @@ flowchart TD
 - [ ] Bước 2: Lessons Learned draft + CEO confirm
 - [ ] Bước 3: Update IP status
 - [ ] Bước 4: Close tasks + scheduler
-- [ ] Bước 5: Update kanban
-- [ ] Bước 6: Archive IP
+- [ ] Bước 5: Archive IP
+- [ ] Bước 6: Change log (optional)
 - [ ] Bước 7: Notify team
 ```
 

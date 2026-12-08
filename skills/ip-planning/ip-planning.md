@@ -18,7 +18,6 @@ description: Lập kế hoạch chi tiết cho IP (IP Planning) — bổ sung ex
 | File / Folder | Vai trò |
 |---------------|---------|
 | `improvement/IP-[XXX]-doing.md` | File IP (đã tạo ở giai đoạn hoạch định) |
-| `improvement/kanban-board.md` | Cập nhật trạng thái IP → `doing` |
 | `plans/IP-[XXX]/plan.csv` | **Plan dạng bảng** — sản phẩm đầu ra chính của workflow này |
 | `scheduler.csv` | Lịch theo dõi tổng — assign, follow, review |
 
@@ -112,11 +111,10 @@ Khi lập kế hoạch (planning), chọn **chính xác GitHub ID** từ bảng 
 
 ---
 
-### Bước 3 — Cập nhật Scheduler & Kanban Board
+### Bước 3 — Cập nhật Status & Scheduler
 
 1. Cập nhật **Status** trong file IP (`IP-[XXX]-doing.md`) → `doing`.
-2. Cập nhật **Kanban Board** (`improvement/kanban-board.md`) → chuyển IP sang cột **Doing**.
-3. Bổ sung các mốc assign/follow/review vào `scheduler.csv`.
+2. Bổ sung các mốc assign/follow/review vào `scheduler.csv`.
 
 ---
 

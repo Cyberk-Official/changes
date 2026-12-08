@@ -12,17 +12,13 @@ Tại đây, các AI Agents không chỉ là công cụ lập trình, mà đóng
 
 ## 🧠 Nguyên tắc Hoạt động (The Core Loop)
 
-Mọi hành động của Agent trong workspace này đều phải xoay quanh "Tam giác Quản trị":
+Mọi hành động của Agent trong workspace này đều xoay quanh 2 phần:
 
 1. **Định nghĩa (Define) - `improvement/IP-XXX-doing.md`:**
     * Đây là "Hiến pháp". Nếu nó không được viết ở đây, nó không tồn tại.
-    * Mọi thay đổi phải được định nghĩa rõ ràng: Mục tiêu, Lý do, Kết quả then chốt (Key Results).
+    * Mọi thay đổi phải được định nghĩa rõ ràng: Mục tiêu, Lý do, Kết quả then chốt (Key Results), và trạng thái nằm trực tiếp trong file IP (`improvement/`, `pending/`, `archived/`).
 
-2. **Theo dõi (Track) - `improvement/kanban-board.md`:**
-    * Đây là "Bảng điều khiển". Nó phản ánh sự thật về trạng thái hiện tại.
-    * Luôn cập nhật trạng thái ngay khi có sự thay đổi (Backlog -> To Do -> In Progress -> Done).
-
-3. **Ghi nhận (Log) - `change-logs/` + `scheduler.csv`:**
+2. **Ghi nhận (Log) - `change-logs/` + `scheduler.csv`:**
     * Đây là "Hộp đen". Nó lưu trữ bằng chứng thực thi để truy vết sau này.
     * `scheduler.csv`: Single source of truth cho lịch gửi tài liệu, follow, review.
     * `change-logs/`: Lưu trữ nhật ký thay đổi và lessons learned.
@@ -57,7 +53,7 @@ Mọi hành động của Agent trong workspace này đều phải xoay quanh "T
   * Đọc IP đã được hoạch định, bổ sung Plans và Execution Plan.
   * Tạo task files cho từng bộ phận trong `tasks/IP-[XXX]/`.
   * Thêm lịch gửi tài liệu/follow/review vào `scheduler.csv`.
-  * Cập nhật Kanban board và theo dõi tiến độ.
+  * Cập nhật trạng thái trong file IP và theo dõi tiến độ.
 
 ### 4. Tạo Task (Task Creation)
 
@@ -88,8 +84,7 @@ Mọi hành động của Agent trong workspace này đều phải xoay quanh "T
 * **Nhiệm vụ của Agent:**
   * **Bước 0 (Bắt buộc):** Hỏi CEO để xác định trường hợp + thu thập thông tin.
   * **Viết Lessons Learned** trực tiếp vào file IP (không tạo post-mortem riêng).
-  * Di chuyển file IP về `improvement/archive/`.
-  * Cập nhật Kanban board → Done/Cancelled.
+  * Di chuyển file IP về `improvement/archived/`.
   * Tạo change log trong `change-logs/` (optional).
 * **Câu hỏi bắt buộc:**
   * **Hoàn thành:** "3 điều TỐT?", "3 điều cải thiện?", "Bài học?"
@@ -111,7 +106,7 @@ Mọi hành động của Agent trong workspace này đều phải xoay quanh "T
         [HH:MM] KHỞI TẠO: Tạo file IP-00X.md
         [HH:MM] CẬP NHẬT: Thêm nội dung vào mục Key Results.
         [HH:MM] LỖI: Không tìm thấy file tham chiếu X.
-        [HH:MM] HOÀN THÀNH: Đã update Kanban board sang trạng thái In Progress.
+        [HH:MM] HOÀN THÀNH: Đã cập nhật trạng thái IP-00X sang doing và ghi lịch vào scheduler.csv.
         ```
 
 * **Sau khi IP đóng:** Lessons Learned được viết vào file IP và lưu trong `change-logs/`.

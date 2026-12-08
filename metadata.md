@@ -11,7 +11,6 @@ Quy ước chung xem [[metadata-rule]].
 | `ip` | Kế hoạch cải tiến (Improvement Plan) |
 | `strategy` | Chiến lược dài hạn (Strategy) |
 | `readme` | File tổng quan, mục lục, hướng dẫn của thư mục |
-| `kanban` | Bảng theo dõi tiến độ Kanban |
 | `diary` | Nhật ký thực hiện IP/Strategy |
 | `thinking` | Suy nghĩ, thảo luận, ghi chú cá nhân của CEO |
 | `workflow` | Quy trình, hướng dẫn thực hiện |
