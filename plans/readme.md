@@ -22,7 +22,6 @@ Thư mục này chứa các task cụ thể được break-down từ Improvement
 ```
 tasks/
 ├── readme.md                ← Bạn đang đây
-├── telegram-groups.env      ← Chat IDs cho Telegram groups
 ├── notify-task.sh           ← Script gửi task tự động
 ├── IP-023/                  ← Tasks từ IP-023 (Dịch vụ Mới)
 │   ├── IP-023-DES.md
@@ -79,5 +78,5 @@ bun run follow.ts IP-027 ALL             # follow tất cả task của IP
 2. Thêm bot vào mỗi group
 3. Gửi 1 tin nhắn trong mỗi group
 4. Chạy `cd tools/telegram-notify && npx tsx src/notify.ts setup` để lấy chat IDs
-5. Điền vào `tasks/telegram-groups.env`
+5. Điền vào `tools/telegram-notify/telegram-groups.env` (hoặc `tools/telegram-notify/src/channels.json`)
 6. Chạy `notify-task.sh` → mỗi nhóm nhận task tự động

@@ -4,7 +4,7 @@ tags: [operations, sales, delivery, handover, process, handbook]
 status: todo
 priority: high
 created-date: 2026-09-18
-updated-date: 2026-09-18
+updated-date: 2026-12-08
 author: anderson
 owner: Anderson (CEO)
 ---
@@ -20,7 +20,7 @@ owner: Anderson (CEO)
   * Khi công ty scale lên, nếu không chuẩn hóa bước này sẽ thành bottleneck — đặc biệt khi có nhiều deal chạy song song.
 
 * **Phạm vi (Scope):**
-  * Quy trình này nằm **SAU** khi deal chốt trên Board SALE (Status = Contract/Review) và **TRƯỚC** bước kick-off chính thức.
+  * Quy trình này nằm **SAU** khi deal được chốt (ký hợp đồng / xác nhận triển khai) và **TRƯỚC** bước kick-off chính thức.
   * Vị trí trong handbook: `05-product-owner/` — đặt trước `po-kick-off/`, ví dụ `po-pre-kickoff-handover/` hoặc `sale-to-project-handover/`.
 
 * **Key Results (Kết quả cần đạt):**
@@ -46,8 +46,8 @@ owner: Anderson (CEO)
     - Thời điểm bàn giao (trong vòng 2 ngày sau khi chốt deal)
     - Criteria: khi nào coi là "bàn giao thành công"
 
-  * *KR4 (Tích hợp Board):*
-    Kết nối quy trình với Board SALE — khi card chuyển sang cột `Contract`, trigger reminder bàn giao cho Sale lead.
+  * *KR4 (Tích hợp theo dõi Sale):*
+    Gắn nhắc bàn giao vào hệ thống theo dõi Sale (Google Sheet sau khi tái quy hoạch từ Telegram; đã bỏ GitHub Board SALE).
 
 * **Timeline:**
 
@@ -61,5 +61,5 @@ owner: Anderson (CEO)
 * **Liên kết:**
   * Handbook kick-off: [`po-kick-off/`](../../handbook/05-product-owner/po-kick-off/)
   * Handbook handover (client): [`po-handover/`](../../handbook/05-product-owner/po-handover/)
-  * Board SALE: [GitHub Project #5](https://github.com/orgs/Cyberk-Official/projects/5)
+  * Theo dõi Sale: tái quy hoạch sang Google Sheet *(đã bỏ GitHub Board SALE ngày 2026-12-08)*
   * Skill create-lead: [`proposal/skills/create-lead/`](../../proposal/skills/create-lead/)
